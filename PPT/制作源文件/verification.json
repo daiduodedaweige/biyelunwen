@@ -1,0 +1,347 @@
+{
+  "passed": true,
+  "main_slides": 34,
+  "backup_slides": 5,
+  "reference_slides": 2,
+  "checks": [
+    {
+      "check": "PPTX has unique ZIP members",
+      "passed": true
+    },
+    {
+      "check": "PPTX ZIP CRC passes",
+      "passed": true
+    },
+    {
+      "check": "All XML and internal relationships resolve",
+      "passed": true
+    },
+    {
+      "check": "41 pages: 34 main, 5 backup and 2 references",
+      "passed": true
+    },
+    {
+      "check": "Exact reference canvas size",
+      "passed": true
+    },
+    {
+      "check": "PDF navigation bookmarks present",
+      "passed": true
+    },
+    {
+      "check": "Updated author metadata",
+      "passed": true
+    },
+    {
+      "check": "Updated thesis title metadata",
+      "passed": true
+    },
+    {
+      "check": "Speaker notes on every slide",
+      "passed": true
+    },
+    {
+      "check": "All bitmap assets come directly from the reference deck",
+      "passed": true
+    },
+    {
+      "check": "Data tables remain native PowerPoint tables",
+      "passed": true
+    },
+    {
+      "check": "Page 1: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 2: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 3: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 4: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 5: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 6: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 7: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 8: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 9: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 10: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 11: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 12: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 13: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 14: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 15: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 16: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 17: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 18: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 19: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 20: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 21: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 22: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 23: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 24: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 25: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 26: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 27: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 28: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 29: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 30: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 31: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 32: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 33: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 34: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 35: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 36: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 37: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 38: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 39: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 40: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "Page 41: unique shape IDs",
+      "passed": true
+    },
+    {
+      "check": "All authored text survives PDF rendering and extraction",
+      "passed": true
+    },
+    {
+      "check": "Editable objects stay within the slide",
+      "passed": true
+    },
+    {
+      "check": "Old draft platform and experimental claims removed",
+      "passed": true
+    },
+    {
+      "check": "PPT references numbered consecutively from page 6",
+      "passed": true
+    },
+    {
+      "check": "Reference [1] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [2] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [3] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [4] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [5] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [6] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [7] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [8] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Reference [9] retains thesis bibliographic format",
+      "passed": true
+    },
+    {
+      "check": "Page 6 paper example and matching concern occupy one paragraph block",
+      "passed": true
+    },
+    {
+      "check": "Main recovery counts match the thesis table",
+      "passed": true
+    },
+    {
+      "check": "Recovery replay cost values match the thesis",
+      "passed": true
+    },
+    {
+      "check": "Token reduction is recomputed from thesis values",
+      "passed": true
+    },
+    {
+      "check": "Alias results preserve both planned and parseable denominators",
+      "passed": true
+    },
+    {
+      "check": "RTL错误: diagnosis totals match both temperatures",
+      "passed": true
+    },
+    {
+      "check": "性质错误: diagnosis totals match both temperatures",
+      "passed": true
+    },
+    {
+      "check": "Batch counts match thesis merged column",
+      "passed": true
+    },
+    {
+      "check": "Limited artifact results preserve generated-artifact and run counts",
+      "passed": true
+    },
+    {
+      "check": "Conditional proof scope is explicit",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=9999 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=10000 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=10001 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=26999 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=27000 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=27001 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "Full contract boundary row B=4194304 matches thesis",
+      "passed": true
+    },
+    {
+      "check": "No computed text/table overflow",
+      "passed": true
+    }
+  ],
+  "issues": [],
+  "pptx_bytes": 4359450,
+  "pdf_bytes": 9895831,
+  "source_sha256": {
+    "PPT_REF/韦境-预答辩_new.pptx": "f43c93881de2e0e61be1d9b0990452174a0c75cf9c089eadb98d5455fd7cbded",
+    "论文/hs20291-大语言模型辅助的硬件形式验证恢复与证明增强方法研究.docx": "4911f7d01ae1fff7a074c5d52df0a6821dd5258a2d47a0c8daf980f760ca21ca"
+  }
+}

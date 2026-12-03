@@ -1,0 +1,47 @@
+[
+  {
+    "number": 1,
+    "thesis_number": 12,
+    "entry": "[1] Bai Y, Bany Hamad G, Suhaib S, et al. AssertionForge: Enhancing formal verification assertion generation with structured representation of specifications and RTL[EB/OL]. 2025. https://arxiv.org/abs/2503.19174."
+  },
+  {
+    "number": 2,
+    "thesis_number": 41,
+    "entry": "[2] Krishnamurthy R, Chitnis D, Prodromakis T. Closing the loop on LLM-generated RTL assertions with quality-aware formal verification[EB/OL]. 2026. https://arxiv.org/abs/2606.21451."
+  },
+  {
+    "number": 3,
+    "thesis_number": 48,
+    "entry": "[3] Peled D, Kroening D, Tautschnig M, et al. Large lemma miners: Can LLMs do induction proofs for hardware?[EB/OL]. 2025. https://arxiv.org/abs/2511.02521."
+  },
+  {
+    "number": 4,
+    "thesis_number": 30,
+    "entry": "[4] Vasudevan S, Sheridan D, Patel S, et al. GoldMine: Automatic assertion generation using data mining and static analysis[C]//DATE. 2010."
+  },
+  {
+    "number": 5,
+    "thesis_number": 8,
+    "entry": "[5] Orenes-Vera M, Manocha A, Wentzlaff D, et al. AutoSVA: Democratizing formal verification of RTL module interactions[C]//DAC. 2021: 535-540. DOI: 10.1109/DAC18074.2021.9586118."
+  },
+  {
+    "number": 6,
+    "thesis_number": 7,
+    "entry": "[6] Bradley A R. SAT-based model checking without unrolling[C]//VMCAI. 2011: 70-87. DOI: 10.1007/978-3-642-18275-4_7."
+  },
+  {
+    "number": 7,
+    "thesis_number": 9,
+    "entry": "[7] Yan Z, Fang W, Li M, et al. AssertLLM: Generating hardware verification assertions from design specifications via multi-LLMs[EB/OL]. 2024. https://arxiv.org/abs/2411.14436."
+  },
+  {
+    "number": 8,
+    "thesis_number": 13,
+    "entry": "[8] Wu Y, Fang W, Wang J, et al. AssertLLM2: A comprehensive LLM benchmark for assertion generation from design specifications[EB/OL]. 2026. https://arxiv.org/abs/2605.27472."
+  },
+  {
+    "number": 9,
+    "thesis_number": 51,
+    "entry": "[9] Su Y, Bu T, Yang Q, et al. CIll: CTI-guided invariant generation via LLMs for model checking[EB/OL]. 2026. https://arxiv.org/abs/2602.23389."
+  }
+]
